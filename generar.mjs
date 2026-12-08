@@ -90,7 +90,7 @@ const PERFIL = {
     ["UNIVERSITY", "USFX · Sucre, Bolivia"],
     ["DEGREES", "Systems Eng. · Computer Science Eng."],
     ["FOCUS", "Full-stack web · Android · Databases"],
-    ["PROJECTS", "SIGA · Grano y Aroma · Bomberman FanGame"],
+    ["PROJECTS", "Grano y Aroma · Bomberman FanGame"],
     ["GITHUB", "github.com/Alex-JC-dot"],
   ],
   stack: [
@@ -136,7 +136,7 @@ function svg(nombreTema) {
 
   o.push(`<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="titulo desc">`);
   o.push(`<title id="titulo">Alex Calatayud — GitHub profile</title>`);
-  o.push(`<desc id="desc">Systems Engineering and Computer Science student at USFX, Sucre, Bolivia. Stack: C++, Java, JavaScript, Python, SQL, React, Node.js, Tailwind, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, GitHub and VS Code. Projects: SIGA, Grano y Aroma, Bomberman FanGame. ASCII portrait of a Slowpoke.</desc>`);
+  o.push(`<desc id="desc">Systems Engineering and Computer Science student at USFX, Sucre, Bolivia. Stack: C++, Java, JavaScript, Python, SQL, React, Node.js, Tailwind, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, GitHub and VS Code. Projects: Grano y Aroma, Bomberman FanGame. ASCII portrait of a Slowpoke.</desc>`);
   o.push(`<defs>
   <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="${T.fondo1}"/><stop offset=".55" stop-color="${T.fondo2}"/><stop offset="1" stop-color="${T.fondo3}"/>
