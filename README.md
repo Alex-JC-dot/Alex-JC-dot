@@ -23,7 +23,7 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
 
 `C++` · `Unreal Engine 5`
 
-<h2 align="center">🧰 Languages &amp; tools I've put my hands on</h2>
+<h2 align="center">🧰 Languages &amp; tools </h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,py,kotlin,html,css,react,nextjs,nodejs,tailwind,androidstudio,unreal,godot,postgres,mysql,sqlite,supabase,firebase,docker,git,github,vscode&perline=12" alt="C++, Java, JavaScript, TypeScript, Python, Kotlin, HTML, CSS, React, Next.js, Node.js, Tailwind, Android Studio, Unreal Engine, Godot, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, Git, GitHub, VS Code">
