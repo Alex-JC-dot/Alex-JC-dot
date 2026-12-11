@@ -95,4 +95,4 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
   <img src="./thanks-mew.webp" width="500" alt="Mew in a glowing teal forest">
 </p>
 
-<p align="center"><sub>Thanks for visiting · see you… slowly 🩷</sub></p>
+<p align="center"><sub>Thanks for visiting · see you… slowly 💚</sub></p>
