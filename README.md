@@ -92,7 +92,7 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
 <br>
 
 <p align="center">
-  <img src="./thanks.webp" width="100%" alt="Slowpoke floating calmly in turquoise water">
+  <img src="./thanks-mew.webp" width="500" alt="Mew floating in a purple night sky">
 </p>
 
 <p align="center"><sub>Thanks for visiting · see you… slowly 🩷</sub></p>
