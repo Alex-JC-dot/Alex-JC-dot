@@ -88,3 +88,11 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
 <p align="center">
   <a href="mailto:alexcalatayud9@gmail.com"><img src="https://img.shields.io/badge/Gmail-alexcalatayud9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail: alexcalatayud9@gmail.com"></a>
 </p>
+
+<br>
+
+<p align="center">
+  <img src="./thanks.webp" width="100%" alt="Slowpoke floating calmly in turquoise water">
+</p>
+
+<p align="center"><sub>Thanks for visiting · see you… slowly 🩷</sub></p>
