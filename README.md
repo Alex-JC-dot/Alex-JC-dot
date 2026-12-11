@@ -26,7 +26,7 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
 <h2 align="center">🧰 Languages &amp; tools I've put my hands on</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,py,kotlin,html,css,react,nextjs,nodejs,tailwind,androidstudio,unreal,postgres,mysql,sqlite,supabase,firebase,docker,git,github,vscode&perline=12" alt="C++, Java, JavaScript, TypeScript, Python, Kotlin, HTML, CSS, React, Next.js, Node.js, Tailwind, Android Studio, Unreal Engine, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, Git, GitHub, VS Code">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,ts,py,kotlin,html,css,react,nextjs,nodejs,tailwind,androidstudio,unreal,godot,postgres,mysql,sqlite,supabase,firebase,docker,git,github,vscode&perline=12" alt="C++, Java, JavaScript, TypeScript, Python, Kotlin, HTML, CSS, React, Next.js, Node.js, Tailwind, Android Studio, Unreal Engine, Godot, PostgreSQL, MySQL, SQLite, Supabase, Firebase, Docker, Git, GitHub, VS Code">
 </p>
 
 <h2 align="center">⚡ GitHub Stats</h2>
@@ -70,6 +70,7 @@ Action-strategy game inspired by Bomberman, built with Unreal Engine 5.5 for Adv
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
   <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine">
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
